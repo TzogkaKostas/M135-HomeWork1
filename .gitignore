@@ -1,1 +1,3 @@
 *.class
+visitorPattern/*.class
+aspectJ/*.class
