@@ -1,3 +1,7 @@
 *.class
 visitorPattern/*.class
 aspectJ/*.class
+java-reflection/*
+dynamic-proxies/*
+aspectj-example/*
+Tzogka_Kostas*.zip
