@@ -1,3 +1,23 @@
+					COMPILATION
+1.visitorPatter: make
+2.aspectJ: make aspectJCompile
+
+
+					EXECUTION
+1.visitorPatter: java Main
+2.aspectJ: make aspectJRun
+
+
+					COMMENTS:
+1.visitorPatter: -
+2.aspectJ: Στην main γίνεται το insertion, deletion και lookup κάποιων ακεραίων.
+		Μέσα σε κάθε συνάρτηση (δηλαδή μέσα στο thread) εκτυπώνεται ένα μηνύμα 
+		έτσι ώστε να φανεί η ορθότητα εκτέλεσης του προγραμμάτος. Το 'tried' 
+		στο μήνυμα της 'delete' υπάρχει για να φαίνεται ότι έαν δεν υπάρχει το 
+		key μέσα στην δομή δεν θα συμβεί κάποια αλλαγή. 
+
+
+					COMPARISON:
 Ευελιξία:
 Ο μηχανισμός του dynamic proxy είναι πιο ευέλικτος καθώς ο compiler δεν χρειάζεται
 να έχει καμία πληροφορία (κλάσεις, κωδίκας που προκείται να εκτελεσθεί) κατα το 
